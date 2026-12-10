@@ -33,57 +33,87 @@
 <a href="https://instagram.com/atikhasananik06" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="atikhasananik06" height="30" width="40" /></a>
 </p>
 <br>
-<h2>🛠️ Tech Stack</h2>
 
-<h3>🎨 Frontend</h3>
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" /></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" /></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" /></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" /></a>&nbsp;&nbsp;
-  <a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" height="45" alt="React" /></a>&nbsp;&nbsp;
-  <a href="https://nextjs.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="45" height="45" alt="Next.js" /></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS" /></a>&nbsp;&nbsp;
-  <a href="https://redux.js.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" width="45" height="45" alt="Redux" /></a>
-</p>
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Languages and Tools</b>
 
-<h3>⚙️ Backend</h3>
-<p align="left">
-  <a href="https://nodejs.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" /></a>&nbsp;&nbsp;
-  <a href="https://expressjs.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="45" height="45" alt="Express.js" /></a>&nbsp;&nbsp;
-</p>
-
-<h3><h3>🎨 Frontend</h3></h3>
-<p align="left">
-  <a href="https://www.mongodb.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB" /></a>&nbsp;&nbsp;
-  <a href="https://www.postgresql.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL" /></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL" /></a>&nbsp;&nbsp;
-</p>
-
-<h3>🧰 Tools & Platforms</h3>
-<p align="left">
-  <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" alt="Git" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="https://code.visualstudio.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" /></a>&nbsp;&nbsp;
-  <a href="https://www.postman.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="45" height="45" alt="Postman" /></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" height="45" alt="Docker" /></a>&nbsp;&nbsp;
-  <a href="https://ubuntu.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="45" height="45" alt="Ubuntu" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/e10e332e881a57c52548bd5a5dc5ce407ab57509/assets/images/react.svg" alt="icon" width="65" height="65" />
+      <br>React
+    </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/e10e332e881a57c52548bd5a5dc5ce407ab57509/assets/images/logo-javascript.svg" alt="icon" width="65" height="65" />
+      <br>JavaScript
+    </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/8da310742fcc83ea52cd97721f3274b594bea44f/assets/images/nodejs-icon.svg" alt="icon" width="65" height="65" />
+      <br>Node JS
+    </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/e8dfbd854a8c631cab06e57d56ba95ea504879ba/assets/images/expressjs-icon.svg" alt="icon" width="65" height="65" />
+      <br>Express Js
+    </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/8da310742fcc83ea52cd97721f3274b594bea44f/assets/images/mongodb-icon.svg" alt="icon" width="65" height="65" />
+      <br>MongoDB
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/main/assets/images/Mongoose.png" alt="icon" width="65" height="65" />
+      <br>Mongoose
+   </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/8da310742fcc83ea52cd97721f3274b594bea44f/assets/images/firebase.svg" alt="icon" width="65" height="65" />
+      <br>Firebase
+    </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/8da310742fcc83ea52cd97721f3274b594bea44f/assets/images/git-icon.svg" alt="icon" width="65" height="65" />
+      <br>Git
+    </td>
+  </tr>
+  <tr>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/f9fe2fa4d9425f4387c13df85d57811f2e0bd3e3/assets/images/Github.svg" alt="icon" width="65" height="65" />
+      <br>GitHub
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/f9fe2fa4d9425f4387c13df85d57811f2e0bd3e3/assets/images/html-.svg" alt="icon" width="65" height="65" />
+      <br>HTML5
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/f9fe2fa4d9425f4387c13df85d57811f2e0bd3e3/assets/images/css-3.svg" alt="icon" width="65" height="65" />
+      <br>CSS3
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/f9fe2fa4d9425f4387c13df85d57811f2e0bd3e3/assets/images/tailwind.svg" alt="icon" width="65" height="65" />
+      <br>Tailwind CSS
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/f9fe2fa4d9425f4387c13df85d57811f2e0bd3e3/assets/images/material-ui.svg" alt="icon" width="65" height="65" />
+      <br>Material UI
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/294f0eeff111d774fd965d28c9228a177151c1c1/assets/images/visual-studio-code.svg" alt="icon" width="65" height="65" />
+      <br>VS Code
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/294f0eeff111d774fd965d28c9228a177151c1c1/assets/images/postman.svg" alt="icon" width="65" height="65" />
+      <br>Postman
+   </td>
+   <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/mdrobin45/mdrobin45/294f0eeff111d774fd965d28c9228a177151c1c1/assets/images/ubuntu-icon.svg" alt="icon" width="65" height="65" />
+      <br>Ubuntu
+   </td>
+  </tr>
+</table>
 <br>
-<h3 align="left">Support:</h3><br>
-<p><a href="https://www.buymeacoffee.com/atikhasananik"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="atikhasananik" /></a></p><br><br>
+<br>
 
-<br> <br> 
 I’m a Full Stack Web Developer who enjoys turning ideas into products that people actually love to use. I work with React, Node.js, and MongoDB to build modern web applications that are fast, scalable, and easy to maintain.What excites me most is taking an idea from a simple concept to a fully functional product. Whether I’m designing intuitive user interfaces, building reliable backend systems, or developing complete full-stack applications, I focus on creating solutions that are clean, practical, and built for long-term growth.
-
-
 
 I’m especially interested in SaaS products, startup innovation, and using technology to solve real-world problems. Every project is an opportunity to learn, improve, and create something meaningful.
 
-
-
 I'm always happy to connect with people who are passionate about building great products, sharing ideas, or exploring new opportunities.
-
 
 - 🔭 I’m currently working on Modern Web Technology. 
 - 🌱 I’m currently learning REACT JS 
