@@ -95,3 +95,30 @@ I'm always happy to connect with people who are passionate about building great 
 ![GitHub streak stats](https://streak-stats.demolab.com/?user=atikhasananik)  
 
 
+## 🐍 Contribution Matrix
+
+<div align="center">
+
+<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="Atik Hasan GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
+</picture>
+</a>
+
+</div>
+
+---
+
+
