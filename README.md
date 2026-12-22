@@ -8,7 +8,6 @@
   <b>Full Stack Web Developer</b> passionate about building fast, scalable web applications and SaaS products.
 </p>
 
-
 </div>
 
 ### Hi there 👋, I'm Atik Hasan Anik
